@@ -1,0 +1,19 @@
+# Zəka Sahibi Oyunu - Versiya 1.0
+print("--- Zəka Sahibi Oyununa Xoş Gəldiniz! ---")
+
+xal = 0
+suallar = [
+    {"sual": "Dünyanın ən böyük okeanı hansıdır?", "cavab": "Sakit"},
+    {"sual": "Azərbaycanın paytaxtı haradır?", "cavab": "Bakı"},
+    {"sual": "Işıq sürəti saniyədə neçə kilometrdir? (təxmini)", "cavab": "300000"}
+]
+
+for s in suallar:
+    istifadeci_cavabi = input(f"{s['sual']} ")
+    if istifadeci_cavabi.lower() == s['cavab'].lower():
+        print("Doğrudur! +10 xal")
+        xal += 10
+    else:
+        print(f"Səhvdir. Doğru cavab: {s['cavab']}")
+
+print(f"\nOyun bitdi! Toplam xalınız: {xal}")
